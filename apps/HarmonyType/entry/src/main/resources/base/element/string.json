@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "HarmonyType 打字练习"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "HarmonyType 主入口"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "HarmonyType"
+    }
+  ]
+}

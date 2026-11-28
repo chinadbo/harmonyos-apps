@@ -1,0 +1,59 @@
+{
+  "appName": "HarmonyType",
+  "bundleName": "com.harmonytype.app",
+  "version": "1.0.0",
+  "effectiveDate": "2026-11-28",
+  "summary": "HarmonyType 是一款完全离线的打字练习应用，不收集、不上传任何个人数据。",
+  "dataCollection": {
+    "collectsPersonalData": false,
+    "usesNetwork": false,
+    "usesLocation": false,
+    "usesCamera": false,
+    "usesMicrophone": false,
+    "usesContacts": false
+  },
+  "localStorage": {
+    "description": "应用仅在设备本地保存打字练习所需的数据，用户可随时在设置页清除。",
+    "items": [
+      {
+        "name": "测试记录",
+        "storage": "RDB test_record 表",
+        "content": "测试时间、模式、难度、WPM、KPM、准确率、用时、字符统计"
+      },
+      {
+        "name": "错键统计",
+        "storage": "RDB key_stat 表",
+        "content": "按键字符、命中次数、错误次数、最近时间"
+      },
+      {
+        "name": "课程进度",
+        "storage": "RDB lesson_progress 表",
+        "content": "课程编号、是否完成、最佳 WPM、最佳准确率、更新时间"
+      },
+      {
+        "name": "偏好设置",
+        "storage": "Preferences harmony_type_pref",
+        "content": "每日目标、提醒时间、声音开关、连续练习天数"
+      }
+    ]
+  },
+  "permissions": {
+    "description": "应用不声明网络、位置、媒体等敏感权限。",
+    "declared": [],
+    "runtime": [
+      {
+        "name": "本地通知",
+        "usage": "仅在用户主动开启每日提醒时，请求系统通知授权并发送本地练习提醒，不涉及通知权限清单声明。"
+      }
+    ]
+  },
+  "dataSharing": {
+    "sharesWithThirdParty": false,
+    "note": "应用不包含任何网络请求代码，数据不会离开本机。"
+  },
+  "userRights": {
+    "clearData": "设置页提供“清除全部数据”入口，一键删除本地全部记录与设置。",
+    "uninstall": "卸载应用会同时移除所有本地数据。"
+  },
+  "contact": "harmonytype@example.com"
+}

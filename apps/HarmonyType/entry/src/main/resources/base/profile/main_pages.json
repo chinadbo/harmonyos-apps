@@ -1,0 +1,9 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/TypingTestPage",
+    "pages/LessonPage",
+    "pages/StatsPage",
+    "pages/SettingsPage"
+  ]
+}
