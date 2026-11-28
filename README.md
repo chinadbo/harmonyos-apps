@@ -49,6 +49,7 @@
 | 41 | 2026-11-22 | [HarmonyMama](apps/HarmonyMama) | 孕期管理/胎动计数/产检提醒 | ✅ |
 | 42 | 2026-11-24 | [HarmonyAlgo](apps/HarmonyAlgo) | 编程刷题/算法学习/错题本 | ✅ |
 | 43 | 2026-11-26 | [HarmonyCollect](apps/HarmonyCollect) | 收藏品管理/心愿单/价值追踪 | ✅ |
+| 44 | 2026-11-28 | [HarmonyType](apps/HarmonyType) | 打字练习/WPM统计/虚拟键盘/拼音模式 | ✅ |
 
 ## 技术栈
 
