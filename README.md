@@ -50,6 +50,7 @@
 | 42 | 2026-11-24 | [HarmonyAlgo](apps/HarmonyAlgo) | 编程刷题/算法学习/错题本 | ✅ |
 | 43 | 2026-11-26 | [HarmonyCollect](apps/HarmonyCollect) | 收藏品管理/心愿单/价值追踪 | ✅ |
 | 44 | 2026-11-28 | [HarmonyType](apps/HarmonyType) | 打字练习/WPM统计/虚拟键盘/拼音模式 | ✅ |
+| 45 | 2026-11-29 | [HarmonyPulse](apps/HarmonyPulse) | 血压血糖体重记录/AHA分级/趋势图表 | ✅ |
 
 ## 技术栈
 

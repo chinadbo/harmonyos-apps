@@ -1,0 +1,32 @@
+{
+  "appName": "HarmonyPulse",
+  "bundleName": "com.chinadbo.harmonypulse",
+  "version": "1.0.0",
+  "effectiveDate": "2026-11-29",
+  "summary": "HarmonyPulse is a fully offline health record app. All blood pressure, blood sugar and weight data you enter is stored only on this device and is never uploaded, transmitted or shared.",
+  "dataCollected": {
+    "personalIdentity": "None. No account, phone number, name or ID is requested.",
+    "healthRecords": [
+      "Blood pressure (systolic, diastolic, heart rate)",
+      "Blood sugar value and measurement phase",
+      "Body weight value",
+      "Measurement time and optional note"
+    ],
+    "deviceInformation": "None.",
+    "location": "None."
+  },
+  "dataUsage": "Health records are used exclusively to display your own history, compute trends/statistics and generate a text summary when you explicitly choose to copy/export it.",
+  "dataStorage": {
+    "location": "Local relational database (harmony_pulse.db) and local preferences on this device.",
+    "encryption": "Protected by the operating system application sandbox.",
+    "retention": "Kept until you delete a record or clear all data in Settings."
+  },
+  "network": "The app has zero network permissions and makes no network requests. No data leaves the device.",
+  "permissions": {
+    "declaredPermissions": [],
+    "notifications": "Notification permission is requested at runtime only when you enable the daily reminder; it is used solely to show a local measurement reminder."
+  },
+  "thirdParty": "No third-party SDKs, analytics or advertising services are integrated.",
+  "userRights": "You can delete individual records, clear all data in Settings, and uninstall the app to remove all stored data.",
+  "contact": "chinadbo"
+}

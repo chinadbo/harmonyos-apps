@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "HarmonyPulse 血压、血糖、体重健康记录"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "HarmonyPulse 主入口"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "HarmonyPulse"
+    }
+  ]
+}
