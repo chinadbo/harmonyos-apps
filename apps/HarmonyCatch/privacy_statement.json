@@ -1,0 +1,18 @@
+{
+  "name": "HarmonyCatch",
+  "bundleName": "com.harmonycatch.app",
+  "version": "1.0.0",
+  "effectiveDate": "2026-12-02",
+  "statement": "HarmonyCatch 是一款完全离线的钓鱼渔获记录工具。本应用不联网、不采集、不上传、不共享任何个人信息。所有渔获记录、钓点信息与出钓日志仅保存在用户设备的本地数据库中，卸载应用即随之删除。",
+  "permissions": [],
+  "dataCollection": {
+    "collectsPersonalData": false,
+    "networkAccess": false,
+    "thirdPartySdk": false,
+    "localStorage": "渔获记录、钓点档案、出钓日志保存在应用沙箱内的 SQLite 数据库；默认钓法与单位制偏好保存在应用沙箱内的 Preferences"
+  },
+  "userRights": {
+    "deleteData": "在应用内删除单条记录/钓点/日志，或卸载应用即可清除全部本地数据",
+    "contact": "harmonycatch@example.com"
+  }
+}

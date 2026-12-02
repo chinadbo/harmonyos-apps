@@ -51,6 +51,7 @@
 | 43 | 2026-11-26 | [HarmonyCollect](apps/HarmonyCollect) | 收藏品管理/心愿单/价值追踪 | ✅ |
 | 44 | 2026-11-28 | [HarmonyType](apps/HarmonyType) | 打字练习/WPM统计/虚拟键盘/拼音模式 | ✅ |
 | 45 | 2026-11-29 | [HarmonyPulse](apps/HarmonyPulse) | 血压血糖体重记录/AHA分级/趋势图表 | ✅ |
+| 46 | 2026-12-02 | [HarmonyCatch](apps/HarmonyCatch) | 钓鱼记录/渔获日志/钓点管理/鱼种图鉴 | ✅ |
 
 ## 技术栈
 

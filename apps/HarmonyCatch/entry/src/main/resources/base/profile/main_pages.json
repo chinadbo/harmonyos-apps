@@ -1,0 +1,11 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/CatchListPage",
+    "pages/CatchEditPage",
+    "pages/SpotPage",
+    "pages/SpeciesPage",
+    "pages/StatsPage",
+    "pages/TripPage"
+  ]
+}

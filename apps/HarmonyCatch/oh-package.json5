@@ -1,0 +1,11 @@
+{
+  "modelVersion": "5.0.0",
+  "name": "harmony_catch",
+  "version": "1.0.0",
+  "description": "HarmonyCatch - Fishing catch log and spot manager for HarmonyOS",
+  "main": "",
+  "author": "HarmonyCatch",
+  "license": "Apache-2.0",
+  "dependencies": {},
+  "devDependencies": {}
+}

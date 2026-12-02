@@ -1,0 +1,11 @@
+/node_modules
+/oh_modules
+/local.properties
+/.idea
+**/build
+**/.preview
+**/.cxx
+/.hvigor
+**/.test
+.hvigor-cache
+.DS_Store

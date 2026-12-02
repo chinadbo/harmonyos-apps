@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "HarmonyCatch 钓鱼渔获记录"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "渔获记录、钓点管理与鱼种图鉴"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "HarmonyCatch"
+    }
+  ]
+}
