@@ -1,0 +1,6 @@
+# HarmonyGraph obfuscation rules
+# Obfuscation is disabled by default for this sample project.
+-enable-property-obfuscation
+-enable-toplevel-obfuscation
+-enable-filename-obfuscation
+-enable-export-obfuscation

@@ -1,0 +1,11 @@
+{
+  "modelVersion": "5.0.0",
+  "name": "harmonygraph",
+  "version": "1.0.0",
+  "description": "HarmonyGraph - 函数绘图 / 图形计算器",
+  "main": "",
+  "author": "HarmonyGraph Team",
+  "license": "Apache-2.0",
+  "dependencies": {},
+  "devDependencies": {}
+}

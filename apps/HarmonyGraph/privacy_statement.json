@@ -1,0 +1,52 @@
+{
+  "app": {
+    "name": "HarmonyGraph",
+    "bundleName": "com.harmonygraph.app",
+    "version": "1.0.0",
+    "category": "教育工具 / 数学可视化",
+    "vendor": "HarmonyGraph Team"
+  },
+  "privacy": {
+    "statementVersion": "1.0.0",
+    "updatedAt": "2026-12-04",
+    "summary": "HarmonyGraph 是一款完全离线的函数绘图工具。本应用不申请任何系统权限，不联网，不收集、不上传、不共享任何个人信息。",
+    "networkAccess": false,
+    "permissions": [],
+    "thirdPartySdk": [],
+    "dataCollection": {
+      "enabled": false,
+      "personalInformation": [],
+      "deviceInformation": [],
+      "locationInformation": [],
+      "usageInformation": []
+    },
+    "localData": {
+      "description": "函数表达式、颜色与视图偏好仅保存在应用沙箱内的本地数据库中，用于下次启动时恢复您的绘图配置。",
+      "storage": [
+        {
+          "type": "RDB",
+          "database": "harmonygraph.db",
+          "table": "functions",
+          "fields": ["id", "expr", "name", "color", "enabled", "type", "param_expr", "sort"],
+          "exported": false
+        },
+        {
+          "type": "Preferences",
+          "file": "harmonygraph_settings",
+          "fields": ["angleMode", "gridDensity", "lineWidth", "showGrid", "showAxes", "showLabels", "theme", "viewCenterX", "viewCenterY", "viewScaleX", "viewScaleY", "seeded"],
+          "exported": false
+        }
+      ],
+      "deletion": "卸载应用或在「设置 → 数据管理 → 清空全部函数」中即可删除全部本地数据。"
+    },
+    "childrenPrivacy": {
+      "targetUsers": "学生、教师、工程师",
+      "collectsChildData": false,
+      "description": "本应用不收集任何用户数据，适用于各年龄段用户。"
+    },
+    "contact": {
+      "email": "support@harmonygraph.example",
+      "description": "如对本隐私声明有任何疑问，可通过以上邮箱联系我们。"
+    }
+  }
+}

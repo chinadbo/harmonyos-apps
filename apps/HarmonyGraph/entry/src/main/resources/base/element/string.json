@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "HarmonyGraph 函数绘图与图形计算器"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "HarmonyGraph 主入口"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "HarmonyGraph"
+    }
+  ]
+}
