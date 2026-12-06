@@ -53,6 +53,7 @@
 | 45 | 2026-11-29 | [HarmonyPulse](apps/HarmonyPulse) | 血压血糖体重记录/AHA分级/趋势图表 | ✅ |
 | 46 | 2026-12-02 | [HarmonyCatch](apps/HarmonyCatch) | 钓鱼记录/渔获日志/钓点管理/鱼种图鉴 | ✅ |
 | 47 | 2026-12-04 | [HarmonyGraph](apps/HarmonyGraph) | 函数绘图/图形计算器/数学可视化 | ✅ |
+| 48 | 2026-12-06 | [HarmonyGolden](apps/HarmonyGolden) | 黄金时刻摄影助手/日出日落/太阳轨迹 | ✅ |
 
 ## 技术栈
 
