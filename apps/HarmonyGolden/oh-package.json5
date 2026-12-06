@@ -1,0 +1,11 @@
+{
+  "modelVersion": "5.0.0",
+  "name": "harmonygolden",
+  "version": "1.0.0",
+  "description": "HarmonyGolden - 黄金时刻摄影助手",
+  "main": "",
+  "author": "HarmonyGolden Team",
+  "license": "Apache-2.0",
+  "dependencies": {},
+  "devDependencies": {}
+}

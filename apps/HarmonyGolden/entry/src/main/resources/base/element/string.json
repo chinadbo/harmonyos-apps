@@ -1,0 +1,24 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "HarmonyGolden 黄金时刻摄影助手"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "HarmonyGolden 主入口"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "HarmonyGolden"
+    },
+    {
+      "name": "reason_location",
+      "value": "用于计算所在位置的日出日落、黄金时刻与太阳方位，位置仅在本机使用，不会上传"
+    },
+    {
+      "name": "reason_reminder",
+      "value": "用于在黄金时刻开始前提醒您准备拍摄"
+    }
+  ]
+}
