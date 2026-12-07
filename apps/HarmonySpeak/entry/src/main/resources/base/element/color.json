@@ -1,0 +1,84 @@
+{
+  "color": [
+    {
+      "name": "start_window_background",
+      "value": "#0F1117"
+    },
+    {
+      "name": "bg_page",
+      "value": "#0F1117"
+    },
+    {
+      "name": "bg_surface",
+      "value": "#161A24"
+    },
+    {
+      "name": "bg_card",
+      "value": "#1C2130"
+    },
+    {
+      "name": "bg_card_pressed",
+      "value": "#252B3D"
+    },
+    {
+      "name": "border_subtle",
+      "value": "#2B3247"
+    },
+    {
+      "name": "text_primary",
+      "value": "#F4F6FB"
+    },
+    {
+      "name": "text_secondary",
+      "value": "#9BA3B8"
+    },
+    {
+      "name": "text_tertiary",
+      "value": "#6B7387"
+    },
+    {
+      "name": "accent",
+      "value": "#FFB454"
+    },
+    {
+      "name": "accent_deep",
+      "value": "#E8963A"
+    },
+    {
+      "name": "accent_soft",
+      "value": "#33FFB454"
+    },
+    {
+      "name": "accent_dim",
+      "value": "#1AFFB454"
+    },
+    {
+      "name": "success",
+      "value": "#52D68A"
+    },
+    {
+      "name": "warning",
+      "value": "#FFC24B"
+    },
+    {
+      "name": "danger",
+      "value": "#FF6B6B"
+    },
+    {
+      "name": "recording",
+      "value": "#FF4D5E"
+    },
+    {
+      "name": "recording_soft",
+      "value": "#33FF4D5E"
+    },
+    {
+      "name": "teleprompter_bg",
+      "value": "#07090D"
+    },
+    {
+      "name": "teleprompter_sentence",
+      "value": "#7C8599"
+    }
+  ]
+}

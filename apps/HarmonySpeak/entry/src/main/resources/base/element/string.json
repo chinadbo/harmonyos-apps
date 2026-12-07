@@ -1,0 +1,76 @@
+{
+  "string": [
+    {
+      "name": "app_name",
+      "value": "HarmonySpeak"
+    },
+    {
+      "name": "module_desc",
+      "value": "演讲提词与口播练习"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "HarmonySpeak 主入口"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "HarmonySpeak"
+    },
+    {
+      "name": "mic_reason",
+      "value": "用于录制口播练习音频，方便回放自评；录音仅保存在本机应用沙箱"
+    },
+    {
+      "name": "page_index_title",
+      "value": "稿件库"
+    },
+    {
+      "name": "page_script_edit_title",
+      "value": "编辑稿件"
+    },
+    {
+      "name": "page_teleprompter_title",
+      "value": "提词器"
+    },
+    {
+      "name": "page_practice_detail_title",
+      "value": "练习详情"
+    },
+    {
+      "name": "page_stats_title",
+      "value": "练习统计"
+    },
+    {
+      "name": "tab_scripts",
+      "value": "稿件"
+    },
+    {
+      "name": "tab_practices",
+      "value": "练习"
+    },
+    {
+      "name": "tab_stats",
+      "value": "统计"
+    },
+    {
+      "name": "action_save",
+      "value": "保存"
+    },
+    {
+      "name": "action_cancel",
+      "value": "取消"
+    },
+    {
+      "name": "action_delete",
+      "value": "删除"
+    },
+    {
+      "name": "empty_scripts",
+      "value": "还没有稿件，点右下角新建一篇吧"
+    },
+    {
+      "name": "empty_practices",
+      "value": "完成一次提词练习后，记录会出现在这里"
+    }
+  ]
+}

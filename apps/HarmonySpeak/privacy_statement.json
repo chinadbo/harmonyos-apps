@@ -1,0 +1,27 @@
+{
+  "appName": "HarmonySpeak",
+  "packageName": "com.harmony.speak",
+  "version": "1.0.0",
+  "updatedAt": "2026-12-07",
+  "developer": "harmony",
+  "contact": "support@example.com",
+  "privacyUrl": "https://example.com/harmonyspeak/privacy",
+  "summary": "HarmonySpeak 是一款完全离线的演讲提词与口播练习工具。稿件、练习记录与录音均只保存在本机应用沙箱内，不上传、不联网、不收集任何个人信息。",
+  "permissions": [
+    {
+      "name": "ohos.permission.MICROPHONE",
+      "level": "normal",
+      "authorizationMode": "user_grant",
+      "purpose": "仅在用户主动开始练习录音时用于采集麦克风声音，生成练习音频供本机回放自评；拒绝授权不影响提词、稿件编辑与统计功能"
+    }
+  ],
+  "dataCollection": {
+    "collectsPersonalData": false,
+    "networkAccess": false,
+    "thirdPartySharing": false,
+    "localStorage": "稿件与备注、练习记录（时长、字数、语速、日期、备注）保存在本机 Preferences 数据库；练习录音保存于应用沙箱 filesDir/audio 目录，卸载应用即全部删除",
+    "bundledData": "无预置用户数据，无账号体系"
+  },
+  "userRights": "用户可在应用内删除任意稿件/练习记录，卸载应用即清除全部本地数据；如需反馈请通过 contact 邮箱联系开发者。",
+  "childrenPrivacy": "应用不面向儿童，不含广告、支付、社交或任何数据回传功能。"
+}

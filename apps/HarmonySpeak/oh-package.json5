@@ -1,0 +1,6 @@
+{
+  "modelVersion": "5.0.0",
+  "description": "HarmonySpeak 演讲提词/口播练习助手（纯本地、仅麦克风权限）",
+  "dependencies": {},
+  "devDependencies": {}
+}
