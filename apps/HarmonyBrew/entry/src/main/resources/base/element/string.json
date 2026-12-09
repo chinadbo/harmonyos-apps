@@ -1,0 +1,24 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "HarmonyBrew main module"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "HarmonyBrew"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "手冲咖啡冲煮助手"
+    },
+    {
+      "name": "vibrate_reason",
+      "value": "冲煮多段计时到点时震动提醒"
+    },
+    {
+      "name": "main_title",
+      "value": "HarmonyBrew"
+    }
+  ]
+}

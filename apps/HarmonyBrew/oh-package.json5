@@ -1,0 +1,11 @@
+{
+  "modelVersion": "5.0.0",
+  "name": "harmony-brew",
+  "version": "1.0.0",
+  "description": "HarmonyBrew - 手冲咖啡冲煮记录与风味笔记 App",
+  "main": "",
+  "author": "chinadbo",
+  "license": "Apache-2.0",
+  "dependencies": {},
+  "devDependencies": {}
+}
