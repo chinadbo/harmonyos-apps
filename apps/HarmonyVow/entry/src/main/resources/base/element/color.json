@@ -1,0 +1,36 @@
+{
+  "color": [
+    {
+      "name": "start_window_background",
+      "value": "#FFF8F9"
+    },
+    {
+      "name": "primary",
+      "value": "#FF6B8A"
+    },
+    {
+      "name": "primary_light",
+      "value": "#FFB3C6"
+    },
+    {
+      "name": "accent",
+      "value": "#FFD166"
+    },
+    {
+      "name": "page_background",
+      "value": "#FFF8F9"
+    },
+    {
+      "name": "card_background",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "text_primary",
+      "value": "#1A1A1E"
+    },
+    {
+      "name": "text_secondary",
+      "value": "#8A8A8F"
+    }
+  ]
+}

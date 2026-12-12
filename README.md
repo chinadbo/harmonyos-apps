@@ -56,6 +56,7 @@
 | 48 | 2026-12-06 | [HarmonyGolden](apps/HarmonyGolden) | 黄金时刻摄影助手/日出日落/太阳轨迹 | ✅ |
 | 49 | 2026-12-07 | [HarmonySpeak](apps/HarmonySpeak) | 演讲提词器/口播练习/语速分析 | ✅ |
 | 50 | 2026-12-09 | [HarmonyBrew](apps/HarmonyBrew) | 手冲咖啡/冲煮记录/风味笔记/豆子管理 | ✅ |
+| 51 | 2026-12-12 | [HarmonyVow](apps/HarmonyVow) | 婚礼筹备/宾客名单/预算管理/座位表 | ✅ |
 
 ## 技术栈
 

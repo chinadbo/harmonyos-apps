@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "婚礼筹备管家主模块"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "婚礼筹备管家，离线管理宾客、预算、任务与座位"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "婚礼管家"
+    }
+  ]
+}

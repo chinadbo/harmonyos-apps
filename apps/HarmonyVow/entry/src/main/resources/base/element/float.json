@@ -1,0 +1,28 @@
+{
+  "float": [
+    {
+      "name": "page_padding",
+      "value": "16vp"
+    },
+    {
+      "name": "card_radius",
+      "value": "16vp"
+    },
+    {
+      "name": "card_gap",
+      "value": "12vp"
+    },
+    {
+      "name": "title_size",
+      "value": "20fp"
+    },
+    {
+      "name": "body_size",
+      "value": "15fp"
+    },
+    {
+      "name": "caption_size",
+      "value": "12fp"
+    }
+  ]
+}
