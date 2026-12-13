@@ -1,0 +1,6 @@
+# Define project-specific obfuscation rules here.
+# Docs: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/source-obfuscation
+
+# Keep ability / extension entry classes referenced by module.json5.
+-keep-global-name
+-keep-property-name

@@ -1,0 +1,20 @@
+{
+  "string": [
+    {
+      "name": "app_name",
+      "value": "HarmonyRenovate 装修进度管家"
+    },
+    {
+      "name": "reason_photo",
+      "value": "用于选择现场装修照片并保存至本地沙箱，便于对照验收与记录施工进度"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "装修进度管家主界面"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "装修进度管家"
+    }
+  ]
+}

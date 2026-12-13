@@ -1,0 +1,54 @@
+{
+  "title": "隐私声明",
+  "appName": "HarmonyRenovate 装修进度管家",
+  "version": "1.0.0",
+  "updatedAt": "2026-12-14",
+  "summary": "本应用的所有数据仅存储于设备本地应用沙箱，不上传任何服务器，不包含任何第三方 SDK，卸载应用后数据即刻清除。",
+  "dataScope": [
+    {
+      "category": "project",
+      "title": "装修项目信息",
+      "detail": "项目名称、开工日期、预计完工日期、建筑面积、总预算、备注等基本信息。",
+      "storage": "仅存储于设备本地应用沙箱（关系型数据库）",
+      "uploaded": false
+    },
+    {
+      "category": "budget",
+      "title": "预算与支出记录",
+      "detail": "分空间、分品类的预算明细、实际支出、付款节点与日期。",
+      "storage": "仅存储于设备本地应用沙箱（关系型数据库）",
+      "uploaded": false
+    },
+    {
+      "category": "material",
+      "title": "材料清单",
+      "detail": "材料名称、品牌、规格、数量、单价、采购状态与到货日期。",
+      "storage": "仅存储于设备本地应用沙箱（关系型数据库）",
+      "uploaded": false
+    },
+    {
+      "category": "inspection",
+      "title": "验收记录",
+      "detail": "各阶段验收条目、合格与否、整改备注、验收日期及关联照片路径。",
+      "storage": "仅存储于设备本地应用沙箱（关系型数据库）",
+      "uploaded": false
+    },
+    {
+      "category": "photo",
+      "title": "现场照片",
+      "detail": "用户通过系统选择器选中的现场照片副本及其拍摄时间、说明。",
+      "storage": "仅存储于设备本地应用沙箱（filesDir/photos 目录），原始相册照片不被修改",
+      "uploaded": false
+    }
+  ],
+  "permissions": [
+    {
+      "name": "ohos.permission.READ_IMAGEVIDEO",
+      "scene": "仅在使用时（inuse）用于读取用户主动选择的现场照片信息，不扫描、不上传相册内容"
+    }
+  ],
+  "thirdPartySdk": "本应用未集成任何第三方 SDK，不进行数据埋点、广告投放或用户画像。",
+  "network": "本应用不申请网络权限，所有数据不离开设备，不进行云端同步或备份上传。",
+  "uninstall": "卸载应用后，上述全部本地数据（含沙箱内数据库与照片副本）将被系统一并删除，无法恢复。",
+  "contact": "如有疑问，请通过应用内「我的 - 隐私声明」页面查阅最新版本。"
+}
