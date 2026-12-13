@@ -128,3 +128,4 @@ apps/
 | HarmonyEditor | 视频编辑/剪辑/媒体处理 | PhotoAccessHelper选片+时间轴裁剪+滤镜强度+音轨混合+videoEditor导出+RDB项目管理 | [apps/HarmonyEditor](apps/HarmonyEditor) | 2026-09-07 |
 | HarmonyChess | 棋类游戏/国际象棋/策略/教育 | 完整棋规引擎+3档AI(Minimax+alpha-beta)+PGN棋谱+复盘回放+Canvas自绘 | [apps/harmony-chess](apps/harmony-chess) | 2026-10-22 |
 | HarmonySky | 天文观星/月相/天象/教育 | 纯算法天文引擎(太阳/月相/升落)+星图Canvas+月相日历+今日天象+观星词典+MoonWidget卡片，0权限纯离线 | [apps/HarmonySky](apps/HarmonySky) | 2026-10-23 |
+| 52 | 2026-12-14 | [HarmonyRenovate](apps/HarmonyRenovate) | 装修进度管家/施工阶段/预算控制/验收清单 | ✅ |
