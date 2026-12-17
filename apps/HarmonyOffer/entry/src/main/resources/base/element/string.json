@@ -1,0 +1,20 @@
+{
+  "string": [
+    {
+      "name": "app_name",
+      "value": "HarmonyOffer 求职投递管家"
+    },
+    {
+      "name": "module_desc",
+      "value": "HarmonyOffer 求职投递管家主模块"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "求职投递管家，管理岗位、面试、Offer 与简历"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "HarmonyOffer"
+    }
+  ]
+}
