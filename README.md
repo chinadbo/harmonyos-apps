@@ -129,3 +129,5 @@ apps/
 | HarmonyChess | 棋类游戏/国际象棋/策略/教育 | 完整棋规引擎+3档AI(Minimax+alpha-beta)+PGN棋谱+复盘回放+Canvas自绘 | [apps/harmony-chess](apps/harmony-chess) | 2026-10-22 |
 | HarmonySky | 天文观星/月相/天象/教育 | 纯算法天文引擎(太阳/月相/升落)+星图Canvas+月相日历+今日天象+观星词典+MoonWidget卡片，0权限纯离线 | [apps/HarmonySky](apps/HarmonySky) | 2026-10-23 |
 | 52 | 2026-12-14 | [HarmonyRenovate](apps/HarmonyRenovate) | 装修进度管家/施工阶段/预算控制/验收清单 | ✅ |
+| 53 | 2026-12-15 | [HarmonyRent](apps/HarmonyRent) | 房租物业账单管家/租约管理/水电抄表/账期自动生成 | ✅ |
+| 54 | 2026-12-16 | [HarmonyOffer](apps/HarmonyOffer) | 求职投递管家/岗位追踪/面试日程/Offer对比 | ✅ |
