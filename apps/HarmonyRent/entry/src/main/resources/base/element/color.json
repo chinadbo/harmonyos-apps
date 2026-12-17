@@ -1,0 +1,40 @@
+{
+  "color": [
+    {
+      "name": "brand_primary",
+      "value": "#3B6FB6"
+    },
+    {
+      "name": "brand_accent",
+      "value": "#F5A623"
+    },
+    {
+      "name": "danger",
+      "value": "#E5484D"
+    },
+    {
+      "name": "success",
+      "value": "#2E9E6B"
+    },
+    {
+      "name": "bg_page",
+      "value": "#F5F6F8"
+    },
+    {
+      "name": "card_bg",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "text_primary",
+      "value": "#1B1F24"
+    },
+    {
+      "name": "text_secondary",
+      "value": "#7A828C"
+    },
+    {
+      "name": "start_window_background",
+      "value": "#F5F6F8"
+    }
+  ]
+}

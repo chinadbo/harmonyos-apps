@@ -1,0 +1,22 @@
+{
+  "app": "HarmonyRent 租房管家",
+  "version": "1.0.0",
+  "updatedAt": "2026-12-15",
+  "summary": "本应用是一款完全本地化的个人租房管理工具，不收集、不上传任何个人数据。",
+  "dataStorage": {
+    "location": "设备本地沙箱 RDB 数据库（关系型数据库）及 Preferences 配置",
+    "scope": "全部房源、房间、租约、账单、抄表记录、维修工单及设置数据仅存储于当前设备本地沙箱内",
+    "serverUpload": false,
+    "serverUploadDetail": "不上传服务器，不存在任何云端同步或远程接口调用"
+  },
+  "thirdParty": {
+    "sdk": [],
+    "detail": "未集成任何第三方 SDK、统计、广告或推送服务"
+  },
+  "permissions": {
+    "requested": [],
+    "detail": "不申请任何特殊权限，无相册、位置、网络、通讯录等权限采集行为"
+  },
+  "dataRemoval": "卸载应用即清除设备本地沙箱内的全部数据，不保留任何副本",
+  "contact": "本应用为本地工具，无账号体系，无线上用户数据留存"
+}

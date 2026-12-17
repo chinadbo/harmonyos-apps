@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "app_name",
+      "value": "HarmonyRent 租房管家"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "租房管家主界面"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "租房管家"
+    }
+  ]
+}

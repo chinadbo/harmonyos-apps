@@ -1,0 +1,36 @@
+{
+  "float": [
+    {
+      "name": "font_title",
+      "value": "16fp"
+    },
+    {
+      "name": "font_body",
+      "value": "14fp"
+    },
+    {
+      "name": "font_caption",
+      "value": "12fp"
+    },
+    {
+      "name": "radius_card",
+      "value": "12vp"
+    },
+    {
+      "name": "radius_chip",
+      "value": "20vp"
+    },
+    {
+      "name": "padding_card",
+      "value": "14vp"
+    },
+    {
+      "name": "margin_page",
+      "value": "14vp"
+    },
+    {
+      "name": "space_gap",
+      "value": "10vp"
+    }
+  ]
+}
