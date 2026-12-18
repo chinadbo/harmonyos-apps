@@ -1,0 +1,1 @@
+# HarmonyAid obfuscation rules (disabled by default in build-profile.json5)

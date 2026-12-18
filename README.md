@@ -131,3 +131,4 @@ apps/
 | 52 | 2026-12-14 | [HarmonyRenovate](apps/HarmonyRenovate) | 装修进度管家/施工阶段/预算控制/验收清单 | ✅ |
 | 53 | 2026-12-15 | [HarmonyRent](apps/HarmonyRent) | 房租物业账单管家/租约管理/水电抄表/账期自动生成 | ✅ |
 | 54 | 2026-12-16 | [HarmonyOffer](apps/HarmonyOffer) | 求职投递管家/岗位追踪/面试日程/Offer对比 | ✅ |
+| 55 | 2026-12-18 | [HarmonyAid](apps/HarmonyAid) | 急救指南/CPR节拍器/20场景处置/急救箱盘点 | ✅ |

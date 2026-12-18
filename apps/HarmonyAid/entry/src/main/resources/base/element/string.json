@@ -1,0 +1,24 @@
+{
+  "string": [
+    {
+      "name": "app_name",
+      "value": "HarmonyAid 急救指南"
+    },
+    {
+      "name": "module_desc",
+      "value": "HarmonyAid 急救指南与 CPR 节拍助手"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "急救指南主入口，提供急救场景查询与 CPR 节拍辅助"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "HarmonyAid"
+    },
+    {
+      "name": "vibrate_reason",
+      "value": "用于 CPR 节拍器的按压节拍提示振动，帮助保持 100-120 次/分的按压频率"
+    }
+  ]
+}
