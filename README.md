@@ -132,3 +132,4 @@ apps/
 | 53 | 2026-12-15 | [HarmonyRent](apps/HarmonyRent) | 房租物业账单管家/租约管理/水电抄表/账期自动生成 | ✅ |
 | 54 | 2026-12-16 | [HarmonyOffer](apps/HarmonyOffer) | 求职投递管家/岗位追踪/面试日程/Offer对比 | ✅ |
 | 55 | 2026-12-18 | [HarmonyAid](apps/HarmonyAid) | 急救指南/CPR节拍器/20场景处置/急救箱盘点 | ✅ |
+| 56 | 2026-12-20 | [HarmonyScore](apps/HarmonyScore) | 桌游计分板/多人记分/回合历史/战绩统计 | ✅ |

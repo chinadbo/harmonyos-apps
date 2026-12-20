@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "app_name",
+      "value": "HarmonyScore 桌游计分板"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "桌游计分板，支持多桌游模板与战绩统计"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "HarmonyScore"
+    }
+  ]
+}
