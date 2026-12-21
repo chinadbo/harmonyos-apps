@@ -1,0 +1,20 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "家务分工轮值管家主模块"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "家务管家：多人轮值排班、打卡与统计，纯离线运行"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "家务管家"
+    },
+    {
+      "name": "permission_vibrate_reason",
+      "value": "用于家务打卡完成时的轻微触感反馈"
+    }
+  ]
+}
