@@ -133,3 +133,5 @@ apps/
 | 54 | 2026-12-16 | [HarmonyOffer](apps/HarmonyOffer) | 求职投递管家/岗位追踪/面试日程/Offer对比 | ✅ |
 | 55 | 2026-12-18 | [HarmonyAid](apps/HarmonyAid) | 急救指南/CPR节拍器/20场景处置/急救箱盘点 | ✅ |
 | 56 | 2026-12-20 | [HarmonyScore](apps/HarmonyScore) | 桌游计分板/多人记分/回合历史/战绩统计 | ✅ |
+| 57 | 2026-12-21 | [HarmonyChore](apps/HarmonyChore) | 家务分工/轮值排班/清洁打卡/家庭生活工具 | ✅ |
+| 58 | 2026-12-23 | [HarmonyClan](apps/HarmonyClan) | 家谱管理/世系树/亲属称谓计算/家族大事记 | ✅ |

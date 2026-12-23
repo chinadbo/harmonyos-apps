@@ -1,0 +1,9 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/PersonEdit",
+    "pages/PersonDetail",
+    "pages/EventEdit",
+    "pages/KinTermsPage"
+  ]
+}

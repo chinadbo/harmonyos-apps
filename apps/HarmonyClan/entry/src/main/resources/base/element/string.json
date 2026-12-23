@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "app_name",
+      "value": "HarmonyClan 家谱"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "家谱管理：世系树、成员档案、亲属称谓推算、家族大事记与统计"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "HarmonyClan 家谱"
+    }
+  ]
+}

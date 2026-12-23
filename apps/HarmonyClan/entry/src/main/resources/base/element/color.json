@@ -1,0 +1,48 @@
+{
+  "color": [
+    {
+      "name": "primary",
+      "value": "#8B5A2B"
+    },
+    {
+      "name": "accent",
+      "value": "#C0392B"
+    },
+    {
+      "name": "male",
+      "value": "#3B6FB6"
+    },
+    {
+      "name": "female",
+      "value": "#E08BA8"
+    },
+    {
+      "name": "success",
+      "value": "#2E9E6B"
+    },
+    {
+      "name": "danger",
+      "value": "#E5484D"
+    },
+    {
+      "name": "background",
+      "value": "#F7F4EF"
+    },
+    {
+      "name": "card",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "text",
+      "value": "#1B1F24"
+    },
+    {
+      "name": "text_secondary",
+      "value": "#7A828C"
+    },
+    {
+      "name": "divider",
+      "value": "#ECEFF3"
+    }
+  ]
+}

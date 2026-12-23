@@ -1,0 +1,13 @@
+{
+  "modelVersion": "5.0.0",
+  "name": "harmonyclan",
+  "version": "1.0.0",
+  "description": "HarmonyClan 家谱——纯本地离线的家谱管理与亲属称谓推算应用",
+  "main": "",
+  "author": "chinadbo",
+  "license": "",
+  "dependencies": {},
+  "devDependencies": {
+    "@ohos/hypium": "1.0.18"
+  }
+}
