@@ -135,3 +135,4 @@ apps/
 | 56 | 2026-12-20 | [HarmonyScore](apps/HarmonyScore) | 桌游计分板/多人记分/回合历史/战绩统计 | ✅ |
 | 57 | 2026-12-21 | [HarmonyChore](apps/HarmonyChore) | 家务分工/轮值排班/清洁打卡/家庭生活工具 | ✅ |
 | 58 | 2026-12-23 | [HarmonyClan](apps/HarmonyClan) | 家谱管理/世系树/亲属称谓计算/家族大事记 | ✅ |
+| 59 | 2026-12-24 | [HarmonyKnit](apps/HarmonyKnit) | 编织手工管家：项目进度/行数计数/图解网格/毛线库存 | ✅ |
