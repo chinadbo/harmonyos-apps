@@ -1,0 +1,10 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/ProjectEdit",
+    "pages/ProjectDetail",
+    "pages/YarnEdit",
+    "pages/ChartEdit",
+    "pages/StitchTermsPage"
+  ]
+}

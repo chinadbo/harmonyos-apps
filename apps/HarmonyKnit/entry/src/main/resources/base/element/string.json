@@ -1,0 +1,24 @@
+{
+  "string": [
+    {
+      "name": "app_name",
+      "value": "HarmonyKnit"
+    },
+    {
+      "name": "module_desc",
+      "value": "HarmonyKnit 编织手工项目管理"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "HarmonyKnit 编织手工项目管理与行数计数"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "HarmonyKnit"
+    },
+    {
+      "name": "vibrate_reason",
+      "value": "计数点击时提供触感反馈"
+    }
+  ]
+}
