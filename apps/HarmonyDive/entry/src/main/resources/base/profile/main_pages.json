@@ -1,0 +1,10 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/DiveEdit",
+    "pages/DiveDetail",
+    "pages/SiteEdit",
+    "pages/GearEdit",
+    "pages/NdlPage"
+  ]
+}

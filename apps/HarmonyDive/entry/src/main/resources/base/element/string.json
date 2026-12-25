@@ -1,0 +1,20 @@
+{
+  "string": [
+    {
+      "name": "app_name",
+      "value": "HarmonyDive"
+    },
+    {
+      "name": "module_desc",
+      "value": "水肺潜水日志"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "HarmonyDive 水肺潜水日志"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "HarmonyDive"
+    }
+  ]
+}
