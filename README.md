@@ -137,3 +137,4 @@ apps/
 | 58 | 2026-12-23 | [HarmonyClan](apps/HarmonyClan) | 家谱管理/世系树/亲属称谓计算/家族大事记 | ✅ |
 | 59 | 2026-12-24 | [HarmonyKnit](apps/HarmonyKnit) | 编织手工管家：项目进度/行数计数/图解网格/毛线库存 | ✅ |
 | 60 | 2026-12-25 | [HarmonyDive](apps/HarmonyDive) | 水肺潜水日志：潜水点库/气体消耗SAC/NDL查询/装备保养 | ✅ |
+| 61 | 2026-12-26 | [HarmonyRig](apps/HarmonyRig) | PC装机配置单/硬件兼容性体检/功耗估算 | ✅ |

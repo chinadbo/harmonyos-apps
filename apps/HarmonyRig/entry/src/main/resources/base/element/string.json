@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "app_name",
+      "value": "HarmonyRig"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "装机配置单与兼容性体检工具"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "HarmonyRig"
+    }
+  ]
+}
