@@ -1,0 +1,20 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "HarmonyClause 劳动权益计算与举证整理"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "劳动权益计算与仲裁举证整理工具"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "HarmonyClause"
+    },
+    {
+      "name": "app_name",
+      "value": "HarmonyClause"
+    }
+  ]
+}

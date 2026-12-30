@@ -1,0 +1,12 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/CaseEdit",
+    "pages/CaseDetail",
+    "pages/ClaimEdit",
+    "pages/EvidencePage",
+    "pages/TimelinePage",
+    "pages/LawsPage",
+    "pages/HistoryPage"
+  ]
+}

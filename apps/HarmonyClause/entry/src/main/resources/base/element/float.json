@@ -1,0 +1,16 @@
+{
+  "float": [
+    {
+      "name": "page_padding",
+      "value": "16vp"
+    },
+    {
+      "name": "card_radius",
+      "value": "12vp"
+    },
+    {
+      "name": "gap",
+      "value": "12vp"
+    }
+  ]
+}

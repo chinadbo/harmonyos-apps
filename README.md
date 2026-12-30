@@ -138,3 +138,4 @@ apps/
 | 59 | 2026-12-24 | [HarmonyKnit](apps/HarmonyKnit) | 编织手工管家：项目进度/行数计数/图解网格/毛线库存 | ✅ |
 | 60 | 2026-12-25 | [HarmonyDive](apps/HarmonyDive) | 水肺潜水日志：潜水点库/气体消耗SAC/NDL查询/装备保养 | ✅ |
 | 61 | 2026-12-26 | [HarmonyRig](apps/HarmonyRig) | PC装机配置单/硬件兼容性体检/功耗估算 | ✅ |
+| 62 | 2026-12-29 | [HarmonyClause](apps/HarmonyClause) | 劳动权益计算器：离职补偿N/N+1/2N/加班费/年假折算/仲裁证据时间线/12条法条 | ✅ |
