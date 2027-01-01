@@ -139,3 +139,4 @@ apps/
 | 60 | 2026-12-25 | [HarmonyDive](apps/HarmonyDive) | 水肺潜水日志：潜水点库/气体消耗SAC/NDL查询/装备保养 | ✅ |
 | 61 | 2026-12-26 | [HarmonyRig](apps/HarmonyRig) | PC装机配置单/硬件兼容性体检/功耗估算 | ✅ |
 | 62 | 2026-12-29 | [HarmonyClause](apps/HarmonyClause) | 劳动权益计算器：离职补偿N/N+1/2N/加班费/年假折算/仲裁证据时间线/12条法条 | ✅ |
+| 63 | 2026-12-31 | [HarmonyAqua](apps/HarmonyAqua) | 水族箱养护管家：水质参数记录/判定评分/换水计算/60物种图鉴/混养兼容 | ✅ |

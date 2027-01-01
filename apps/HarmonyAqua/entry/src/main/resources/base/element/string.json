@@ -1,0 +1,20 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "HarmonyAqua 水族箱养护管家"
+    },
+    {
+      "name": "app_name",
+      "value": "HarmonyAqua"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "水族箱养护记录与水质管理"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "HarmonyAqua"
+    }
+  ]
+}

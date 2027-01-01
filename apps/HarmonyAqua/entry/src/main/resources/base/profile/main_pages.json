@@ -1,0 +1,13 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/TankEdit",
+    "pages/TankDetail",
+    "pages/WaterPage",
+    "pages/ParamEdit",
+    "pages/SpeciesDetail",
+    "pages/CompatPage",
+    "pages/MaintPage",
+    "pages/CalcPage"
+  ]
+}
